@@ -43,8 +43,7 @@
             <form id="formCrearPregunta" class="space-y-4">
                 <!-- Texto de la pregunta -->
                 <div>
-                    <label for="texto_pregunta" class="block font-semibold mb-1">Texto de la Pregunta</label>
-                    <input type="text" id="texto_pregunta" required class="w-full border p-2 rounded" placeholder="Escribe tu pregunta aquí...">
+                    <label for="texto_pregunta" class="block font-semibold mb-1">Texto de la Pregunta <input type="text" id="texto_pregunta" required class="w-full border p-2 rounded" placeholder="Escribe tu pregunta aquí..."></label>
                 </div>
 
                 <!-- Opciones de Respuesta -->
@@ -52,23 +51,25 @@
                     <p id="label-opciones" class="block font-semibold">Opciones de Respuesta (Selecciona la correcta)</p>
                     
                     <div class="flex items-center gap-2">
-                        <input type="radio" name="correcta" value="0" aria-label="Opción 1 correcta" checked>
-                        <input aria-label="Texto de la opción 1" type="text" id="opcion0" required class="w-full border p-2 rounded" placeholder="Opción 1">
+                        <label for="correcta" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Opción 1 correcta</label><input id="correcta" type="radio" name="correcta" value="0" aria-label="Opción 1 correcta" checked>
+                        <label for="opcion0" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Texto de la opción 1</label>
+<input aria-label="Texto de la opción 1" type="text" id="opcion0" required class="w-full border p-2 rounded" placeholder="Opción 1">
                     </div>
                     <div class="flex items-center gap-2">
-                        <input type="radio" name="correcta" value="1" aria-label="Opción 2 correcta">
-                        <input aria-label="Texto de la opción 2" type="text" id="opcion1" required class="w-full border p-2 rounded" placeholder="Opción 2">
+                        <label for="correcta-1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Opción 2 correcta</label><input id="correcta-1" type="radio" name="correcta" value="1" aria-label="Opción 2 correcta">
+                        <label for="opcion1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Texto de la opción 2</label>
+<input aria-label="Texto de la opción 2" type="text" id="opcion1" required class="w-full border p-2 rounded" placeholder="Opción 2">
                     </div>
                     <div class="flex items-center gap-2">
-                        <input type="radio" name="correcta" value="2" aria-label="Opción 3 correcta">
-                        <input aria-label="Texto de la opción 3" type="text" id="opcion2" required class="w-full border p-2 rounded" placeholder="Opción 3">
+                        <label for="correcta-2" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Opción 3 correcta</label><input id="correcta-2" type="radio" name="correcta" value="2" aria-label="Opción 3 correcta">
+                        <label for="opcion2" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Texto de la opción 3</label>
+<input aria-label="Texto de la opción 3" type="text" id="opcion2" required class="w-full border p-2 rounded" placeholder="Opción 3">
                     </div>
                 </div>
 
                 <!-- Puntos de Recompensa -->
                 <div>
-                    <label for="puntos_recompensa" class="block font-semibold mb-1">Puntos de Recompensa</label>
-                    <input type="number" id="puntos_recompensa" value="10" min="1" class="w-full border p-2 rounded">
+                    <label for="puntos_recompensa" class="block font-semibold mb-1">Puntos de Recompensa <input type="number" id="puntos_recompensa" value="10" min="1" class="w-full border p-2 rounded"></label>
                 </div>
 
                 <!-- Botón Enviar -->
@@ -93,11 +94,11 @@ document.getElementById("formCrearPregunta").addEventListener("submit", async (e
     e.preventDefault(); // Evita que la página recargue o bote al login
 
     const textoPregunta = document.getElementById("texto_pregunta").value;
-    const puntos = parseInt(document.getElementById("puntos_recompensa").value);
+    const puntos = Number.parseInt(document.getElementById("puntos_recompensa").value);
     
     // Obtener qué radio button fue seleccionado (0, 1 o 2)
     const radioSeleccionado = document.querySelector('input[name="correcta"]:checked');
-    const indiceCorrecto = radioSeleccionado ? parseInt(radioSeleccionado.value) : 0;
+    const indiceCorrecto = radioSeleccionado ? Number.parseInt(radioSeleccionado.value) : 0;
 
     // Crear la lista de opciones boleanamente evaluadas
     const opciones = [

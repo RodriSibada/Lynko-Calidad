@@ -22,14 +22,16 @@
             
             <div class="form-group">
                 <label>Correo electrónico</label>
-                <input aria-label="Correo electrónico" type="email" name="correo" placeholder="ejemplo@correo.com" required>
+                <label for="correo" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Correo electrónico</label>
+<input id="correo" aria-label="Correo electrónico" type="email" name="correo" placeholder="ejemplo@correo.com" required>
             </div>
             
             <div class="form-group" style="margin-bottom: 15px;">
                 <label for="inputPassword" style="display: block; font-weight: 700; margin-bottom: 5px;">Contraseña</label>
                 
                 <div class="password-wrapper" style="position: relative; display: flex; align-items: center; width: 100%;">
-                    <input type="password" 
+                    <label for="inputPassword" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Mínimo 8 caracteres</label>
+<input type="password" 
                     id="inputPassword" 
                     name="contrasena" 
                     placeholder="Mínimo 8 caracteres" 
@@ -65,7 +67,8 @@
             <p class="text-sm text-gray-600 mb-4">Ingresa tu correo electrónico registrado y te enviaremos instrucciones.</p>
             
             <form id="formRecuperarCorreo">
-                <input aria-label="Correo para recuperar contraseña" type="email" id="correoRecuperar" required placeholder="tucorreo@email.com" class="w-full border p-3 rounded-lg mb-4 focus:ring-2 focus:ring-orange-500 outline-none">
+                <label for="correoRecuperar" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Correo para recuperar contraseña</label>
+<input aria-label="Correo para recuperar contraseña" type="email" id="correoRecuperar" required placeholder="tucorreo@email.com" class="w-full border p-3 rounded-lg mb-4 focus:ring-2 focus:ring-orange-500 outline-none">
                 <button type="submit" class="w-full bg-orange-500 text-white font-bold p-3 rounded-lg hover:bg-orange-600 transition">Enviar Correo</button>
             </form>
         </div>
@@ -84,7 +87,8 @@
             <p class="text-sm text-gray-600 mb-4">Ingresa tu nueva contraseña segura.</p>
             
             <form id="formNuevaPassword">
-                <input aria-label="Nueva contraseña" type="password" id="nuevaPassword" required placeholder="Nueva contraseña" class="w-full border p-3 rounded-lg mb-4 focus:ring-2 focus:ring-orange-500 outline-none">
+                <label for="nuevaPassword" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Nueva contraseña</label>
+<input aria-label="Nueva contraseña" type="password" id="nuevaPassword" required placeholder="Nueva contraseña" class="w-full border p-3 rounded-lg mb-4 focus:ring-2 focus:ring-orange-500 outline-none">
                 <button type="submit" class="w-full bg-orange-500 text-white font-bold p-3 rounded-lg hover:bg-orange-600 transition">Actualizar Contraseña</button>
             </form>
         </div>

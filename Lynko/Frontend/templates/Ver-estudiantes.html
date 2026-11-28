@@ -39,7 +39,8 @@
             
             <div class="search-container" style="margin-bottom: 20px;">
                 <form action="/admin/estudiantes" method="GET" style="display: flex; gap: 10px;">
-                    <input type="text" name="q" placeholder="🔍 Buscar estudiante por nombre..." aria-label="Buscar estudiante por nombre" 
+                    <label for="q" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Buscar estudiante por nombre</label>
+<input id="q" type="text" name="q" placeholder="🔍 Buscar estudiante por nombre..." aria-label="Buscar estudiante por nombre" 
                     value="{{ query_busqueda or '' }}" 
                     style="padding: 10px; width: 100%; max-width: 900px; border-radius: 8px; border: 1px solid #ccc; font-family: 'Nunito', sans-serif;">
                     <button type="submit" class="btn-primary" style="padding: 10px 20px; width: 100px;">Buscar</button>
@@ -126,18 +127,15 @@
                     <input type="hidden" name="id_usuario" id="edit_id_usuario">
 
                     <div class="form-group">
-                        <label for="edit_nombre">Nombre del Alumno</label>
-                        <input type="text" name="nombre" id="edit_nombre" class="form-input" required>
+                        <label for="edit_nombre">Nombre del Alumno <input type="text" name="nombre" id="edit_nombre" class="form-input" required></label>
                     </div>
 
                     <div class="form-group">
-                        <label for="edit_correo">Correo Electrónico</label>
-                        <input type="email" name="correo" id="edit_correo" class="form-input" required>
+                        <label for="edit_correo">Correo Electrónico <input type="email" name="correo" id="edit_correo" class="form-input" required></label>
                     </div>
 
                     <div class="form-group">
-                        <label for="edit_puntaje">Puntaje Total (EXP)</label>
-                        <input type="number" name="puntaje_total" id="edit_puntaje" class="form-input" min="0" required>
+                        <label for="edit_puntaje">Puntaje Total (EXP) <input type="number" name="puntaje_total" id="edit_puntaje" class="form-input" min="0" required></label>
                     </div>
 
                     <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 20px;">
