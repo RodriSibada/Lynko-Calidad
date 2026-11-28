@@ -2,6 +2,21 @@ let activeCameraBaile = null;
 let activePoseBaile = null;
 window.temporizadorIntervalo = null;
 
+// Envía los puntos de un minijuego completado; devuelve { ok, mensaje } (compartido por baile y reto semanal)
+window.enviarPuntosMinijuego = async function (idUsuario, idActividad) {
+    const response = await fetch('/completar-minijuego', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+            id_usuario: Number.parseInt(idUsuario),
+            actividad_id: Number.parseInt(idActividad),
+            puntos: 40
+        })
+    });
+    const resultado = await response.json();
+    return { ok: response.ok && resultado.status === "success", mensaje: resultado.mensaje };
+};
+
 document.addEventListener("DOMContentLoaded", () => {
     // --- 1. APERTURA DE MODALES DINÁMICOS ---
     const botonesAbrir = document.querySelectorAll('.btn-abrir-modal-examen');
@@ -80,17 +95,8 @@ document.addEventListener("DOMContentLoaded", () => {
             }
 
             try {
-                const response = await fetch('/completar-minijuego', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        id_usuario: Number.parseInt(idUsuario),
-                        actividad_id: Number.parseInt(idActividad),
-                        puntos: 40
-                    })
-                });
-                const resultado = await response.json();
-                if (response.ok && resultado.status === "success") {
+                const resultado = await window.enviarPuntosMinijuego(idUsuario, idActividad);
+                if (resultado.ok) {
                     alert("¡Reto completado con éxito! Puntos ganados 💎");
                     location.reload();
                 } else {

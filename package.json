@@ -1,0 +1,13 @@
+{
+  "name": "lynko-frontend-tests",
+  "private": true,
+  "description": "Pruebas unitarias de los scripts del frontend de Lynko",
+  "scripts": {
+    "test": "node --test tests/js/*.test.js",
+    "coverage": "c8 --reporter=lcov --reporter=text --report-dir=coverage --include=Lynko/Frontend/static/js/baile.js --include=Lynko/Frontend/static/js/memorama.js --include=Lynko/Frontend/static/js/global.js node --test tests/js/*.test.js"
+  },
+  "devDependencies": {
+    "c8": "10.1.2",
+    "jsdom": "24.1.0"
+  }
+}

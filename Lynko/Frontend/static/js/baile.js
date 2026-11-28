@@ -53,18 +53,8 @@ window.iniciarMediaPipeBaile = function(idActividad, idUsuario, yaCompletado) {
                     btnCompletar.innerText = "Guardando puntos...";
 
                     try {
-                        const response = await fetch('/completar-minijuego', {
-                            method: 'POST',
-                            headers: { 'Content-Type': 'application/json' },
-                            body: JSON.stringify({
-                                id_usuario: Number.parseInt(idUsuario),
-                                actividad_id: Number.parseInt(idActividad),
-                                puntos: 40 
-                            })
-                        });
-
-                        const resultado = await response.json();
-                        if (response.ok && resultado.status === "success") {
+                        const resultado = await window.enviarPuntosMinijuego(idUsuario, idActividad);
+                        if (resultado.ok) {
                             alert("¡Baile completado con éxito! Puntos reclamados 💃🕺");
                             location.reload();
                         } else {
