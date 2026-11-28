@@ -88,7 +88,7 @@ window.iniciarMediaPipeBaile = function(idActividad, idUsuario, yaCompletado) {
         }
     });
 
-    activePoseBaile = pose;
+    let activePoseBaile = pose;
 
     const camera = new Camera(videoElement, {
         onFrame: async () => {
@@ -100,5 +100,5 @@ window.iniciarMediaPipeBaile = function(idActividad, idUsuario, yaCompletado) {
         height: 280
     });
     camera.start();
-    activeCameraBaile = camera;
+    let activeCameraBaile = camera;
 }

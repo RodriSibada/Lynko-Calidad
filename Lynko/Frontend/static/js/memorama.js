@@ -55,7 +55,7 @@ function iniciarContadorRegresivo(segundosTotales, idActividad) {
 
     if (typeof temporizadorIntervalo !== 'undefined' && temporizadorIntervalo) clearInterval(temporizadorIntervalo);
 
-    temporizadorIntervalo = setInterval(() => {
+    window.temporizadorIntervalo = setInterval(() => {
         let minutos = Math.floor(tiempoRestante / 60);
         let segundos = tiempoRestante % 60;
         let textoMinutos = minutos < 10 ? '0' + minutos : minutos;

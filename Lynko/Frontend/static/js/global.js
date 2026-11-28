@@ -1,6 +1,6 @@
 let activeCameraBaile = null;
 let activePoseBaile = null;
-let temporizadorIntervalo = null;
+window.temporizadorIntervalo = null;
 
 document.addEventListener("DOMContentLoaded", () => {
     // --- 1. APERTURA DE MODALES DINÁMICOS ---
