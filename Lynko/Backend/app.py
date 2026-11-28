@@ -10,6 +10,9 @@ from pydantic import BaseModel
 from fastapi.templating import Jinja2Templates
 from datetime import datetime, timedelta
 from config_templates import templates 
+
+# La cookie de sesión solo viaja por HTTPS salvo que COOKIE_SECURE=false (desarrollo local)
+COOKIE_SECURE = os.getenv("COOKIE_SECURE", "true").lower() == "true"
 from config.database import obtener_conexion
 from models.auth import login_usuario, registrar_nuevo_estudiante, verificar_token_en_bd, eliminar_sesion_en_bd, enviar_correo_recuperacion
 from routers import estudiantes
@@ -158,7 +161,7 @@ def procesar_login(correo: str = Form(...), contrasena: str = Form(...)):
             value=f"{id_u}:{rol_limpio}:{token_sesion}",
             httponly=True, 
             samesite="lax", 
-            secure=False    
+            secure=COOKIE_SECURE
         )
         return response
 
