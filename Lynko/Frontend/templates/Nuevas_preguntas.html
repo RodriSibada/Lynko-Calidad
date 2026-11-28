@@ -43,49 +43,42 @@
             <p style="color: #718096; font-size: 14px; text-align: center; margin-bottom: 25px;">Añade preguntas al banco de Lynko</p>
 
             <div class="form-group">
-                <label for="id_materia">Materia de la Pregunta</label>
-                <select id="id_materia" name="id_materia" required>
+                <label for="id_materia">Materia de la Pregunta <select id="id_materia" name="id_materia" required>
                     <option value="1">Matemáticas</option>
                     <option value="2">Español</option>
                     <option value="3">Biología</option>
-                </select>
+                </select></label>
             </div>
 
             <div class="form-group">
-                <label for="pregunta">Enunciado de la Pregunta</label>
-                <textarea id="pregunta" name="pregunta" rows="3" placeholder="Ej: ¿Cuánto es 5 + 3?" required></textarea>
+                <label for="pregunta">Enunciado de la Pregunta <textarea id="pregunta" name="pregunta" rows="3" placeholder="Ej: ¿Cuánto es 5 + 3?" required></textarea></label>
             </div>
 
             <div class="options-block">
                 <h4>Opciones de Respuesta</h4>
                 <div class="form-group">
-                    <label for="opcion1">Opción 1</label>
-                    <input type="text" id="opcion1" name="opcion1" placeholder="Escribe la primera opción" required>
+                    <label for="opcion1">Opción 1 <input type="text" id="opcion1" name="opcion1" placeholder="Escribe la primera opción" required></label>
                 </div>
                 <div class="form-group">
-                    <label for="opcion2">Opción 2</label>
-                    <input type="text" id="opcion2" name="opcion2" placeholder="Escribe la segunda opción" required>
+                    <label for="opcion2">Opción 2 <input type="text" id="opcion2" name="opcion2" placeholder="Escribe la segunda opción" required></label>
                 </div>
                 <div class="form-group">
-                    <label for="opcion3">Opción 3</label>
-                    <input type="text" id="opcion3" name="opcion3" placeholder="Escribe la tercera opción" required>
+                    <label for="opcion3">Opción 3 <input type="text" id="opcion3" name="opcion3" placeholder="Escribe la tercera opción" required></label>
                 </div>
             </div>
 
             <div class="form-group">
-                <label for="correcta">¿Cuál es la opción correcta?</label>
-                <select id="correcta" name="correcta" required>
+                <label for="correcta">¿Cuál es la opción correcta? <select id="correcta" name="correcta" required>
                     <option value="1">Opción 1</option>
                     <option value="2">Opción 2</option>
                     <option value="3">Opción 3</option>
-                </select>
+                </select></label>
             </div>
 
             <input type="hidden" name="nivel" value="1">
 
             <div class="form-group">
-                <label for="puntos">Puntos de recompensa (EXP)</label>
-                <input type="number" id="puntos" name="puntos" value="10" min="5" max="100" required>
+                <label for="puntos">Puntos de recompensa (EXP) <input type="number" id="puntos" name="puntos" value="10" min="5" max="100" required></label>
             </div>
 
             <button type="submit" class="btn-submit">Guardar Pregunta</button>

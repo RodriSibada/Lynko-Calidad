@@ -22,19 +22,22 @@
 
             <div class="form-group">
                 <label>Tu Nombre</label>
-                <input aria-label="Nombre" type="text" name="nombre" placeholder="¿Cómo te llamas?" required>
+                <label for="nombre" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Nombre</label>
+<input id="nombre" aria-label="Nombre" type="text" name="nombre" placeholder="¿Cómo te llamas?" required>
             </div>
 
             <div class="form-group">
                 <label>Correo electrónico</label>
-                <input aria-label="Correo electrónico" type="email" name="correo" placeholder="ejemplo@correo.com" required>
+                <label for="correo" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Correo electrónico</label>
+<input id="correo" aria-label="Correo electrónico" type="email" name="correo" placeholder="ejemplo@correo.com" required>
             </div>
 
             <div class="form-group" style="margin-bottom: 15px;">
                 <label for="inputPassword" style="display: block; font-weight: 700; margin-bottom: 5px;">Contraseña</label>
     
                 <div class="password-wrapper" style="position: relative; display: flex; align-items: center; width: 100%;">
-                    <input type="password" 
+                    <label for="inputPassword" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Mínimo 8 caracteres</label>
+<input type="password" 
                     id="inputPassword" 
                     name="contrasena" 
                     placeholder="Mínimo 8 caracteres" 
