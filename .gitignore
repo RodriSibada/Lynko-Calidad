@@ -3,3 +3,9 @@
 Lynko/Backend/.env
 *.pyc
 __pycache__/
+
+# Dependencias y reportes de pruebas
+node_modules/
+coverage/
+coverage.xml
+.coverage

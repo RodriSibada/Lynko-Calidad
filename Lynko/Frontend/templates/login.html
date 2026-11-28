@@ -20,29 +20,7 @@
             <p style="color: #D32F2F; font-weight: 700; font-size: 14px; text-align: center;">{{ error }}</p>
             {% endif %}
             
-            <div class="form-group">
-                <label for="correo">Correo electrónico</label>
-<input id="correo" aria-label="Correo electrónico" type="email" name="correo" placeholder="ejemplo@correo.com" required>
-            </div>
-            
-            <div class="form-group" style="margin-bottom: 15px;">
-                <label for="inputPassword" style="display: block; font-weight: 700; margin-bottom: 5px;">Contraseña</label>
-                
-                <div class="password-wrapper" style="position: relative; display: flex; align-items: center; width: 100%;">
-                    <label for="inputPassword" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap">Mínimo 8 caracteres</label>
-<input type="password" 
-                    id="inputPassword" 
-                    name="contrasena" 
-                    placeholder="Mínimo 8 caracteres" 
-                    required
-                    style="width: 100%; padding: 12px 45px 12px 15px; border: 2px solid #E2E8F0; border-radius: 12px; font-family: 'Nunito', sans-serif; font-size: 16px; box-sizing: border-box;">
-        
-                    <button type="button" 
-                        id="btnTogglePassword" 
-                        style="position: absolute; right: 15px; background: none; border: none; cursor: pointer; font-size: 18px; padding: 0; line-height: 1; display: flex; align-items: center; justify-content: center; z-index: 10;">
-                        �
-                    </button>
-                </div>
+            {% include "partials/campo_correo_password.html" %}
                 <button type="submit" class="btn-auth">Ingresar</button>
 
 
