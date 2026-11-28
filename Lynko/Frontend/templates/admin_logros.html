@@ -51,18 +51,18 @@
                 <h3 style="font-family: 'Fredoka', sans-serif;"><i>✨</i> Añadir Medalla</h3>
                 <form action="/admin/crear-logro" method="POST" id="badge-form">
                     <div class="form-group" id="group-name">
-                        <label>Nombre del Logro</label>
-                        <input type="text" name="nombre" class="form-input" placeholder="Ej: Maestro de las Sumas" required>
+                        <label for="nombre">Nombre del Logro</label>
+                        <input id="nombre" type="text" name="nombre" class="form-input" placeholder="Ej: Maestro de las Sumas" required>
                     </div>
 
                     <div class="form-group" id="group-req">
-                        <label>Descripción del Requisito</label>
-                        <textarea name="descripcion" class="form-input" rows="3" placeholder="Ej: Resuelve 10 ejercicios matemáticos sin fallar." required></textarea>
+                        <label for="descripcion">Descripción del Requisito</label>
+                        <textarea id="descripcion" name="descripcion" class="form-input" rows="3" placeholder="Ej: Resuelve 10 ejercicios matemáticos sin fallar." required></textarea>
                     </div>
 
                     <div class="form-group" id="group-url">
-                        <label>URL de la Medalla/Icono</label>
-                        <input type="url" name="imagen_medalla" class="form-input" placeholder="https://ejemplo.com/icono.png">
+                        <label for="imagen-medalla">URL de la Medalla/Icono</label>
+                        <input id="imagen-medalla" type="url" name="imagen_medalla" class="form-input" placeholder="https://ejemplo.com/icono.png">
                     </div>
 
                     <button type="submit" class="btn-primary" id="btn-submit-badge" style="width: 100%; margin-top: 10px;">Registrar Logro 🏆</button>
